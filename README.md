@@ -23,7 +23,7 @@ I'm Bhavi, an aspiring AI/ML and Data Analytics professional interested in build
 
 - 🎓 **Education:** BCA (Artificial Intelligence & Machine Learning), Lovely Professional University.
 - 🔭 **Currently working on:** Explainable AI Workbench.
-- 💡 **Beyond the Code:** A confident public speaker who enjoys communicating ideas, and an enthusiastic learner who loves exploring new technologies, and turning ideas into meaningful projects.
+- 💡 **Beyond the Code:** A confident public speaker who enjoys communicating ideas, alongside an enthusiastic learner who loves exploring new technologies and turning ideas into meaningful projects.
 
 
 

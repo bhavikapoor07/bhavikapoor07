@@ -6,10 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bhavikapoor07">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/bhavi-kapoor-aiml/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -19,7 +15,7 @@
   </a>
 </p>
 
----
+
 
 ## ✦ About Me
 
@@ -32,16 +28,16 @@ I'm Bhavi, an aspiring AI/ML and Data Analytics professional interested in build
 
 
 
-## 🌍 International Academic Experience
+### 🌍 International Academic Experience
 
-### Moscow Pedagogical State University (MPGU)
-**Moscow, Russia | International Semester Exchange Programme**
+**_Moscow Pedagogical State University (MPGU)_**
+**_Moscow, Russia | International Semester Exchange Programme_**
 
 Selected for an international semester exchange programme at MPGU after successfully navigating multiple interview rounds and selection stages.
 
 This experience provided an opportunity to study in an international academic environment, engage with a different educational culture, and broaden my academic and personal perspectives.
 
----
+
 
 ## ✦ Areas of Interest
 
@@ -55,23 +51,23 @@ This experience provided an opportunity to study in an international academic en
   <img src="https://img.shields.io/badge/NLP-9333EA?style=flat-square" alt="NLP" />
 </p>
 
----
+
 
 ## ✦ Tech Stack & Tools
 
-## 💻 Programming Languages
+### 💻 Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,c,java" alt="Programming languages" />
 </p>
 
-## 🧠 AI, Machine Learning & Deep Learning
+### 🧠 AI, Machine Learning & Deep Learning
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-## 🐍 Python Libraries & Data Analytics
+### 🐍 Python Libraries & Data Analytics
 
 **Data Manipulation & Numerical Computing**
 

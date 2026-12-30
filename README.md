@@ -28,23 +28,21 @@ I'm Bhavi, an aspiring AI/ML and Data Analytics professional interested in build
 
 
 
-### 🌍 International Academic Experience
+### 🌍 International Academic Internship
 
-**_Moscow Pedagogical State University (MPGU)_**
-**_Moscow, Russia | International Semester Exchange Programme_**
+**Moscow Pedagogical State University (MPGU)**  
+*Moscow, Russia | Third-Semester International Academic Programme*
 
-Selected for an international semester exchange programme at MPGU after successfully navigating multiple interview rounds and selection stages.
+Selected for an international academic programme at MPGU after successfully navigating multiple interview rounds and selection stages.
 
-This experience provided an opportunity to study in an international academic environment, engage with a different educational culture, and broaden my academic and personal perspectives.
-
-
+Officially recognised by MPGU as an internship, this semester-long international experience provided an opportunity to study in a different academic environment, engage with a new educational culture, and broaden my academic, professional, and personal perspectives. It also strengthened my adaptability, cross-cultural communication, and independence.
 
 ## ✦ Areas of Interest
 
 <p>
   <img src="https://img.shields.io/badge/Artificial_Intelligence-172554?style=flat-square" alt="Artificial Intelligence" />
   <img src="https://img.shields.io/badge/Machine_Learning-0B6E69?style=flat-square" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Data_Science-1D4ED8?style=flat-square" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/Deep_Learning-1D4ED8?style=flat-square" alt="Deep Learning" />
   <img src="https://img.shields.io/badge/Explainable_AI-064E3B?style=flat-square" alt="Explainable AI" />
   <img src="https://img.shields.io/badge/Data_Analytics-7C3AED?style=flat-square" alt="Data Analytics" />
   <img src="https://img.shields.io/badge/Business_Intelligence-0F766E?style=flat-square" alt="Business Intelligence" />
@@ -58,62 +56,67 @@ This experience provided an opportunity to study in an international academic en
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" />
+  <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" />
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" />
 </p>
 
-### 🧠 AI, Machine Learning & Deep Learning
+### 💡 AI, Machine Learning & Deep Learning
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" title="TensorFlow" />
+  <img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" title="OpenCV" />
+  <img src="https://skillicons.dev/icons?i=sklearn" alt="Scikit-learn" title="Scikit-learn" />
+</p>
 
 ### 🐍 Python Libraries & Data Analytics
 
 **Data Manipulation & Numerical Computing**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" alt="Pandas" title="Pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" alt="NumPy" title="NumPy" />
+</p>
 
 **Data Visualization**
 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" alt="Matplotlib" title="Matplotlib" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/seaborn/seaborn-original.svg" width="48" alt="Seaborn" title="Seaborn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg" width="48" alt="Plotly" title="Plotly" />
+</p>
 
 **Natural Language Processing**
 
-![NLTK](https://img.shields.io/badge/NLTK-85C1E9?style=for-the-badge)
+![NLTK](https://img.shields.io/badge/NLTK-85C1E9?style=for-the-badge&logoColor=white)
 
 **Geospatial Data Visualization**
 
-![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge&logoColor=white)
 
 
-
-## 🗄️ Databases & Business Intelligence
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
-  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" alt="Tableau" />
-</p>
-
-## 🛠️ Development & Tools
+### 🗄️ Databases & Business Intelligence
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,pycharm" alt="Development tools" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="48" alt="Microsoft SQL Server (SSMS)" title="Microsoft SQL Server (SSMS)" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/microsoft-power-bi/default.svg" width="48" alt="Power BI" title="Power BI" />
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/tableau/default.svg" width="48" alt="Tableau" title="Tableau" />
 </p>
 
----
+### 🛠️ Development & Tools
 
-## ✦ GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhavikapoor07&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C896&icon_color=00C896&text_color=C9D1D9" height="180" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavikapoor07&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C896&text_color=C9D1D9" height="180" alt="Most used languages" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=pycharm" alt="PyCharm" title="PyCharm" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="48" alt="Streamlit" title="Streamlit" />
 </p>
+
+
+
 
 ## ✦ Contribution Streak
 
@@ -133,7 +136,7 @@ This experience provided an opportunity to study in an international academic en
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavikapoor07&bg_color=0D1117&color=00C896&line=00C896&point=FFFFFF&area=true&hide_border=true" alt="GitHub commit activity graph" />
 </p>
 
----
+
 
 ## ✦ Let's Connect!
 
@@ -143,6 +146,7 @@ I'm always open to connecting with curious minds, exchanging ideas, learning fro
   <a href="https://www.linkedin.com/in/bhavi-kapoor-aiml/">
     <img src="https://img.shields.io/badge/LinkedIn-Bhavi_Kapoor-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:bhavikapoor07@gmail.com">
     <img src="https://img.shields.io/badge/Email-Let's_Talk-00C896?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>

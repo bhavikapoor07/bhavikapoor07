@@ -147,8 +147,8 @@ I'm always open to connecting with curious minds, exchanging ideas, learning fro
     <img src="https://img.shields.io/badge/LinkedIn-Bhavi_Kapoor-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:bhavikapoor07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's_Talk-00C896?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhavikapoor07@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 

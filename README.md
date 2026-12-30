@@ -27,11 +27,10 @@ I'm Bhavi, an aspiring AI/ML and Data Analytics professional interested in build
 
 - 🎓 **Education:** BCA (Artificial Intelligence & Machine Learning), Lovely Professional University.
 - 🔭 **Currently working on:** Explainable AI Workbench.
-- 🌍 **International Experience:** Selected for an international semester exchange programme at **Moscow Pedagogical State University (MPGU), Russia**, after successfully clearing multiple interview rounds and selection stages.
 - 💡 **Beyond the Code:** A confident public speaker who enjoys communicating ideas, and an enthusiastic learner who loves exploring new technologies, and turning ideas into meaningful projects.
 
 
----
+
 
 ## 🌍 International Academic Experience
 
@@ -42,14 +41,15 @@ Selected for an international semester exchange programme at MPGU after successf
 
 This experience provided an opportunity to study in an international academic environment, engage with a different educational culture, and broaden my academic and personal perspectives.
 
+---
 
 ## ✦ Areas of Interest
 
 <p>
   <img src="https://img.shields.io/badge/Artificial_Intelligence-172554?style=flat-square" alt="Artificial Intelligence" />
   <img src="https://img.shields.io/badge/Machine_Learning-0B6E69?style=flat-square" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Data_Science-1D4ED8?style=flat-square" alt="Deep Learning" />
   <img src="https://img.shields.io/badge/Explainable_AI-064E3B?style=flat-square" alt="Explainable AI" />
-  <img src="https://img.shields.io/badge/Data_Science-1D4ED8?style=flat-square" alt="Data Science" />
   <img src="https://img.shields.io/badge/Data_Analytics-7C3AED?style=flat-square" alt="Data Analytics" />
   <img src="https://img.shields.io/badge/Business_Intelligence-0F766E?style=flat-square" alt="Business Intelligence" />
   <img src="https://img.shields.io/badge/NLP-9333EA?style=flat-square" alt="NLP" />
@@ -59,24 +59,42 @@ This experience provided an opportunity to study in an international academic en
 
 ## ✦ Tech Stack & Tools
 
-**Programming Languages**
+## 💻 Programming Languages
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,c,java" alt="Programming languages" />
 </p>
 
-**Machine Learning & Data Science**
+## 🧠 AI, Machine Learning & Deep Learning
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" alt="Machine learning tools" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat" alt="Seaborn" />
-</p>
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Databases & Business Intelligence**
+## 🐍 Python Libraries & Data Analytics
+
+**Data Manipulation & Numerical Computing**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Data Visualization**
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
+**Natural Language Processing**
+
+![NLTK](https://img.shields.io/badge/NLTK-85C1E9?style=for-the-badge)
+
+**Geospatial Data Visualization**
+
+![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge)
+
+
+
+## 🗄️ Databases & Business Intelligence
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
@@ -85,7 +103,7 @@ This experience provided an opportunity to study in an international academic en
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white" alt="Tableau" />
 </p>
 
-**Development & Tools**
+## 🛠️ Development & Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,pycharm" alt="Development tools" />
@@ -97,33 +115,33 @@ This experience provided an opportunity to study in an international academic en
 ## ✦ GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhavikapoor07-ux&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C896&icon_color=00C896&text_color=C9D1D9" height="180" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavikapoor07-ux&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C896&text_color=C9D1D9" height="180" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bhavikapoor07&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C896&icon_color=00C896&text_color=C9D1D9" height="180" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavikapoor07&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00C896&text_color=C9D1D9" height="180" alt="Most used languages" />
 </p>
 
 ## ✦ Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=bhavikapoor07-ux&theme=dark&hide_border=true&background=0D1117&ring=00C896&fire=00C896&currStreakLabel=00C896" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=bhavikapoor07&theme=dark&hide_border=true&background=0D1117&ring=00C896&fire=00C896&currStreakLabel=00C896" alt="GitHub contribution streak" />
 </p>
 
 ## ✦ Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhavikapoor07-ux&theme=github_dark" alt="GitHub contribution activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhavikapoor07&theme=github_dark" alt="GitHub contribution activity" />
 </p>
 
 ## ✦ Commit Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavikapoor07-ux&bg_color=0D1117&color=00C896&line=00C896&point=FFFFFF&area=true&hide_border=true" alt="GitHub commit activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavikapoor07&bg_color=0D1117&color=00C896&line=00C896&point=FFFFFF&area=true&hide_border=true" alt="GitHub commit activity graph" />
 </p>
 
 ---
 
 ## ✦ Let's Connect!
 
-I'm always interested in connecting with people passionate about Artificial Intelligence, Machine Learning, Data Science, and Analytics.
+I'm always open to connecting with curious minds, exchanging ideas, learning from diverse perspectives, and exploring opportunities to grow and create together.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bhavi-kapoor-aiml/">
